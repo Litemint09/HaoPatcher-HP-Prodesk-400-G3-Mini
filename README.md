@@ -14,7 +14,7 @@ Notes, fixes and helper scripts from one person's attempt to make the [HAO patch
   proven in a QEMU virtual machine, and nobody had shown it on a Kaby Lake desktop with the Intel GPU driving the display.
 * What this repo documents is the **layer of post-install fixes** that took that unproven image from "kernel panic" to
   "a desktop you can use": each fix found by reading the machine's own logs, with the evidence and the reasoning kept.
-* Start with the story: **[docs/WRITEUP.md](docs/WRITEUP.md)**.
+* Start with the story: **[WRITEUP.md](WRITEUP.md)**.
 
 ## Status at a glance
 
@@ -25,17 +25,17 @@ Notes, fixes and helper scripts from one person's attempt to make the [HAO patch
 | Wi-Fi (Intel) | Works | With laobamac's AirportItlwm 2.4.0 alpha build |
 | Audio | Works | SimpleHDA + AppleALC, in that tested order |
 | Bluetooth | Controller is detected "On" | Daily use not confirmed; the daemon still restarts in a loop |
-| Dock magnification | Fix applied, result not yet reported | An HAO interface unit; see [FIXES](docs/FIXES.md) |
+| Dock magnification | Fix applied, result not yet reported | An HAO interface unit; see [FIXES](FIXES.md) |
 | Terminal text invisible (translucent window) | Cause found, fix applied, result not yet reported | Unsigned Intel Metal driver |
 | Overall smoothness vs. macOS 26 on the same box | Better, not equal | Apps run through HAO's translator; `MenuBarAgent` is CPU-hungry |
 
-Details and caveats: [docs/STATUS.md](docs/STATUS.md). Open problems: [docs/KNOWN-ISSUES.md](docs/KNOWN-ISSUES.md).
+Details and caveats: [STATUS.md](STATUS.md). Open problems: [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
 
 ## Hardware and host
 
 HP ProDesk, Core i5-7500T, Intel HD Graphics 630 (`8086:5912`), 16 GB, Intel Wi-Fi/Bluetooth card, Realtek Ethernet,
 a 200-series chipset audio controller, a spare 512 GB SSD for Golden Gate. The same PC runs macOS Tahoe 26.7.3 under
-OpenCore and serves as the **donor and build machine**. See [docs/HARDWARE.md](docs/HARDWARE.md).
+OpenCore and serves as the **donor and build machine**. See [HARDWARE.md](HARDWARE.md).
 
 ## How it fits together
 
@@ -50,7 +50,7 @@ OpenCore and serves as the **donor and build machine**. See [docs/HARDWARE.md](d
         └──► boot the SSD → collect logs → analyse → next fix
 ```
 
-The most useful habit in this repo is the loop in [docs/LOG-WORKFLOW.md](docs/LOG-WORKFLOW.md): attach the SSD to the
+The most useful habit in this repo is the loop in [LOG-WORKFLOW.md](LOG-WORKFLOW.md): attach the SSD to the
 working Mac, pull the unified logs and crash reports of the last boot, and read the real error before changing anything.
 
 ## Suggested order
