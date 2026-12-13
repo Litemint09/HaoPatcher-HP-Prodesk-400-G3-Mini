@@ -24,7 +24,7 @@ Notes, fixes and helper scripts from one person's attempt to make the [HAO patch
 |---|---|---|
 | Boots to a desktop on the Intel iGPU (DisplayPort) | Works | After the EFI basics and the Metal compiler fix |
 | Finder, icons, Dock icons | Works | After swapping the icon agent; the beachball loop is gone |
-| Wi-Fi (Intel) | Works | With laobamac's AirportItlwm 2.4.0 alpha build |
+| Wi-Fi (Intel) | Works | With laobamac's AirportItlwm 2.4.0 alpha build from minhnhan-tran (https://github.com/minhnhan-tran/AirportItlwm/releases)|
 | Audio | Works | SimpleHDA + AppleALC, in that tested order |
 | Bluetooth | Controller is detected "On" | Daily use not confirmed; the daemon still restarts in a loop |
 | Dock magnification | Fix applied, result not yet reported | An HAO interface unit; see [FIXES](FIXES.md) |
