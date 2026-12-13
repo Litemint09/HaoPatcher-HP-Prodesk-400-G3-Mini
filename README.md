@@ -29,8 +29,8 @@ Notes, fixes and helper scripts from my attempt to make the [HAO patcher](https:
 | Wi-Fi (Intel) | Works | With laobamac's AirportItlwm 2.4.0 alpha build from [minhnhan-tran](https://github.com/minhnhan-tran/AirportItlwm/releases)|
 | Audio | Works | [Laobamac](https://github.com/laobamac/SimpleHDA/releases/tag/v1.0.3) SimpleHDA + AppleALC, in that tested order |
 | Bluetooth | Controller is detected "On" | Daily use not confirmed; the daemon still restarts in a loop |
-| Dock magnification | Fix applied, result not yet reported | An HAO interface unit; see [FIXES](FIXES.md) |
-| Terminal text invisible (translucent window) | Cause found, fix applied, result not yet reported | Unsigned Intel Metal driver |
+| Dock magnification | Works | An HAO interface unit; see [FIXES](FIXES.md) |
+| Terminal text invisible (translucent window) | Works | Unsigned Intel Metal driver |
 | Overall smoothness vs. macOS 26 on the same box | Better, not equal | Apps run through HAO's translator; `MenuBarAgent` is CPU-hungry |
 
 Details and caveats: [STATUS.md](STATUS.md). Open problems: [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
