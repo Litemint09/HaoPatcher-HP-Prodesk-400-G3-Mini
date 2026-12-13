@@ -2,7 +2,7 @@
 
 # Golden Gate (macOS 27) on a Kaby Lake HP ProDesk with the HAO patcher
 
-Notes, fixes and helper scripts from one person's attempt to make the [HAO patcher](https://github.com/lythka/hao-patcher)'s
+Notes, fixes and helper scripts from my attempt to make the [HAO patcher](https://github.com/lythka/hao-patcher)'s
 **generic** Golden Gate image usable on an **HP ProDesk (Core i5-7500T, Intel HD Graphics 630)**.
 
 > **Read this first.** This is experimental, unsupported, and was tested on **one machine**. It lowers system security
@@ -12,8 +12,8 @@ Notes, fixes and helper scripts from one person's attempt to make the [HAO patch
 
 ## What this is, and what it is not
 
-* HAO already builds the Golden Gate image. **We did not write a patcher.** The upstream "generic" target was only ever
-  proven in a QEMU virtual machine, and nobody had shown it on a Kaby Lake desktop with the Intel GPU driving the display.
+* HAO already builds the Golden Gate image. **I did not write a patcher.** The upstream "generic" target was only ever
+  proven in a QEMU virtual machine, and nobody had shown it on a Kaby Lake desktop with the Intel GPU driving the display. I mainly use KGP (HAO-X299) Project and feed it to Claude AI (free account).
 * What this repo documents is the **layer of post-install fixes** that took that unproven image from "kernel panic" to
   "a desktop you can use": each fix found by reading the machine's own logs, with the evidence and the reasoning kept.
 * Start with the story: **[WRITEUP.md](WRITEUP.md)**.
@@ -24,8 +24,8 @@ Notes, fixes and helper scripts from one person's attempt to make the [HAO patch
 |---|---|---|
 | Boots to a desktop on the Intel iGPU (DisplayPort) | Works | After the EFI basics and the Metal compiler fix |
 | Finder, icons, Dock icons | Works | After swapping the icon agent; the beachball loop is gone |
-| Wi-Fi (Intel) | Works | With laobamac's AirportItlwm 2.4.0 alpha build from minhnhan-tran (https://github.com/minhnhan-tran/AirportItlwm/releases)|
-| Audio | Works | SimpleHDA + AppleALC, in that tested order |
+| Wi-Fi (Intel) | Works | With laobamac's AirportItlwm 2.4.0 alpha build from [minhnhan-tran](https://github.com/minhnhan-tran/AirportItlwm/releases)|
+| Audio | Works | [Laobamac] (https://github.com/laobamac/SimpleHDA/releases/tag/v1.0.3) SimpleHDA + AppleALC, in that tested order |
 | Bluetooth | Controller is detected "On" | Daily use not confirmed; the daemon still restarts in a loop |
 | Dock magnification | Fix applied, result not yet reported | An HAO interface unit; see [FIXES](FIXES.md) |
 | Terminal text invisible (translucent window) | Cause found, fix applied, result not yet reported | Unsigned Intel Metal driver |
@@ -57,7 +57,7 @@ working Mac, pull the unified logs and crash reports of the last boot, and read 
 
 ## Suggested order
 
-1. Build the image with upstream HAO (follow *its* instructions; use the generic profile). Install onto a spare SSD.
+1. Build the image with KGP (HAO-X299) (follow *its* instructions; use the generic profile). Install onto a spare SSD. I made a video guide [here](https://youtu.be/fYDLg3hQpcs)
 2. [`gg-efi-kabylake.sh`](scripts/gg-efi-kabylake.sh): legacy CPU power-management kexts off, watchdog args, iGPU
    properties, WhateverGreen.
 3. [`gg-metal-plugin.sh`](scripts/gg-metal-plugin.sh): let macOS 27's Metal compiler service load Intel's compiler plugin (this is
