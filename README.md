@@ -1,3 +1,5 @@
+![HP Prodesk Image](Prodesk.png)
+
 # Golden Gate (macOS 27) on a Kaby Lake HP ProDesk with the HAO patcher
 
 Notes, fixes and helper scripts from one person's attempt to make the [HAO patcher](https://github.com/lythka/hao-patcher)'s
