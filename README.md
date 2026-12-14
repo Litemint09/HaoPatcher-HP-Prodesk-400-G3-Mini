@@ -1,6 +1,6 @@
-![HP Prodesk Image](Prodesk.png)
+![HP Prodesk Image](Screenshot/Prodesk.png)
 
-![HP Prodesk Screenshot](Screenshot.jpeg)
+![HP Prodesk Screenshot](Screenshot/Screenshot.jpeg)
 
 # Golden Gate (macOS 27) on a Kaby Lake HP ProDesk with the HAO patcher
 
