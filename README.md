@@ -1,6 +1,6 @@
 [![Watch the video](Screenshots/ProdeskPlay.png)](https://www.youtube.com/watch?v=J063hyQs8tQ)
 
-![HP Prodesk Screenshot](Screenshot/Screenshot.jpeg)
+![HP Prodesk Screenshot](Screenshots/Screenshot.jpeg)
 
 # Golden Gate (macOS 27) on a Kaby Lake HP ProDesk with the HAO patcher
 
