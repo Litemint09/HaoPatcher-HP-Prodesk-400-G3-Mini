@@ -1,4 +1,4 @@
-![HP Prodesk Image](Screenshot/Prodesk.png)
+[![Watch the video](Screenshots/ProdeskPlay.png)](https://www.youtube.com/watch?v=J063hyQs8tQ)
 
 ![HP Prodesk Screenshot](Screenshot/Screenshot.jpeg)
 
